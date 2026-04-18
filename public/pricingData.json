@@ -1,0 +1,53 @@
+[
+    {
+      "name": "Beginner Plan",
+      "id": 1,
+      "price": "$20/month",
+      "description": "Perfect for beginners starting their fitness journey",
+      "features": [
+        "Access to gym equipment",
+        "Locker facility",
+        "1 free fitness assessment",
+        "Access during standard hours",
+        "Basic workout guidance",
+        "Clean shower facilities",
+        "Mobile app access"
+      ],
+      "popular": false
+    },
+    {
+      "name": "Basic Plan",
+      "id": 2,
+      "price": "$45/month",
+      "description": "Ideal for regular gym users with extra benefits",
+      "features": [
+        "Unlimited gym access",
+        "Group classes (Yoga, Zumba, Cardio)",
+        "Free diet consultation",
+        "2 personal training sessions/month",
+        "Progress tracking",
+        "Access to all equipment zones",
+        "Weekend special classes",
+        "Nutrition tips via app"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Premium Plan",
+      "id": 3,
+      "price": "$80/month",
+      "description": "Complete fitness package with premium facilities",
+      "features": [
+        "24/7 gym access",
+        "Weekly personal trainer",
+        "Customized workout plan",
+        "Steam & sauna access",
+        "Priority support",
+        "Advanced fitness tracking",
+        "Injury prevention guidance",
+        "Private locker",
+        "Free supplements consultation"
+      ],
+      "popular": false
+    }
+  ]
